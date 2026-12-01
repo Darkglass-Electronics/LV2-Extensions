@@ -62,6 +62,11 @@ dg:FuzzBlock
     rdfs:label "Fuzz Block" ;
     rdfs:comment "The Fuzz Block Anagram category, part of Overdrive & Distortion." .
 
+dg:Instrument
+    a rdfs:Class , owl:Class ;
+    rdfs:label "Instrument" ;
+    rdfs:comment "The instrument a block or plugin is better suited for." .
+
 dg:LoaderBlock
     a rdfs:Class , owl:Class ;
     rdfs:subClassOf lv2:Plugin ;
@@ -110,6 +115,17 @@ dg:abbreviation
     rdfs:label "abbreviation" ;
     rdfs:comment "Plugin name abbreviation consisting of 2 or 3 characters in uppercase." .
 
+dg:bass
+    a dg:Instrument ;
+    rdfs:label "bass" ;
+    rdfs:comment "Bass instrument." .
+
+dg:betterSuitedFor
+    a rdf:Property , owl:ObjectProperty ;
+    rdfs:range dg:Instrument ;
+    rdfs:label "better suited for" ;
+    rdfs:comment "What instrument a block or plugin is better suited for." .
+
 dg:blockImageOff
     a rdf:Property , owl:ObjectProperty ;
     rdfs:range owl:Thing ;
@@ -126,6 +142,11 @@ dg:expressionPedalControl
     a lv2:PortProperty ;
     rdfs:label "expression pedal control" ;
     rdfs:comment "Designed for expression pedal use. Can be suggested for expression pedal binding." .
+
+dg:guitar
+    a dg:Instrument ;
+    rdfs:label "guitar" ;
+    rdfs:comment "Guitar instrument." .
 
 dg:hold
     a rdf:Property , owl:DatatypeProperty , lv2:PortProperty ;
