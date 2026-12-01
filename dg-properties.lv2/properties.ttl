@@ -103,6 +103,12 @@ dg:SynthBlock
     rdfs:label "Synth Block" ;
     rdfs:comment "The Synth Block Anagram category, part of Modulation, Synth & Pitch." .
 
+dg:SystemBlock
+    a rdfs:Class , owl:Class ;
+    rdfs:subClassOf lv2:Plugin ;
+    rdfs:label "System Block" ;
+    rdfs:comment "The System Block Anagram category, part of Loaders & Utilities." .
+
 dg:UtilityBlock
     a rdfs:Class , owl:Class ;
     rdfs:subClassOf lv2:Plugin ;
